@@ -1,8 +1,8 @@
-# Lab5
+![University](https://img.shields.io/badge/NTU%20%22KhPI%22-%D0%9A%D0%9D--126-00008B?labelColor=8B0000)
+![Git](https://img.shields.io/badge/_-Git-F05032?logo=git&logoColor=white&labelColor=555555)
+![Python](https://img.shields.io/badge/_-Python-3776AB?logo=python&logoColor=white&labelColor=555555)
 
-![University](https://img.shields.io/badge/NTU%20%22KhPI%22-%D0%9A%D0%9D--126-darkblue?labelColor=8B0000)
-![C++](https://img.shields.io/badge/%20-C%2B%2B-00599C?logo=cplusplus&logoColor=white&labelColor=555555)
-![Python](https://img.shields.io/badge/%20-Python-3776AB?logo=python&logoColor=white&labelColor=555555)
+## Quick references
 
 ## Quick references
 # My First Repository
