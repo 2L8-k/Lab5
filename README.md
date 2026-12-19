@@ -1,10 +1,5 @@
 ![University](https://img.shields.io/badge/NTU%20%22KhPI%22-%D0%9A%D0%9D--126-00008B?labelColor=8B0000)
 ![Git](https://img.shields.io/badge/_-Git-F05032?logo=git&logoColor=white&labelColor=555555)
-
-
-## Quick references
-
-## Quick references
 # My First Repository
 
 ## Quick references
